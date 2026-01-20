@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environments
+.venv/
+env/
+
+# Data
+data/raw/*
+data/processed/*
+!data/raw/.keep
+!data/processed/.keep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
