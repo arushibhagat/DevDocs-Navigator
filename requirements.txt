@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langgraph
+qdrant-client
+openai
+anthropic
+beautifulsoup4
+requests
+markdownify
+fastapi
+uvicorn
+streamlit
+python-dotenv
